@@ -8,6 +8,7 @@ class Student
     public float $scoreHtml;
     public float $scoreCss;
     public float $scorePhp;
+    public string $class;
 
     public function __construct(
         string $studentId,
@@ -16,7 +17,8 @@ class Student
         int $birthYear,
         float $scoreHtml,
         float $scoreCss,
-        float $scorePhp
+        float $scorePhp,
+        string $class = "CNTT1"
     ) {
         $this->studentId = $studentId;
         $this->fullName = $fullName;
@@ -25,6 +27,7 @@ class Student
         $this->scoreHtml = $scoreHtml;
         $this->scoreCss = $scoreCss;
         $this->scorePhp = $scorePhp;
+        $this->class = $class;
     }
     /**
      * @return float
